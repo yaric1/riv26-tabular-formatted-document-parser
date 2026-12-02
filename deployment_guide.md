@@ -19,6 +19,14 @@ From the project root:
 ./deploy.sh [stack-name] [aws-region]
 ```
 
+On Windows, use the PowerShell version instead (requires the AWS CLI, SAM CLI, Docker and Node.js on your PATH):
+
+```powershell
+.\deploy.ps1 [-StackName <name>] [-Region <region>]
+# If script execution is blocked:
+powershell -ExecutionPolicy Bypass -File .\deploy.ps1
+```
+
 Defaults: stack name `uottextract`, region `us-west-2`.
 
 The script performs the full deployment:
